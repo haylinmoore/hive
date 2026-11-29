@@ -119,6 +119,8 @@ in
         }) containerUsers;
 
         # Enable SSH
+        imports = [ ../../../nixos/shared/ssh.nix ];
+
         services.openssh = {
           enable = true;
           settings = {
