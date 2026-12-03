@@ -33,6 +33,7 @@
   security.acme.acceptTerms = true;
   security.acme.defaults.email = "acme@haylinmoore.com";
   security.acme.defaults.profile = "shortlived";
+  security.acme.defaults.keyType = "rsa4096";
   security.acme.defaults.dnsResolver = "kiki.bunny.net:53";
 
   # Re-roll the check time each day so renewals drift apart instead of
