@@ -7,7 +7,6 @@ pkgs.mkShell {
     colmena
     dnscontrol
     sops
-    ssh-to-age
     hive.tools.treefmt
   ];
 }

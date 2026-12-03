@@ -9,7 +9,7 @@ let
 in
 {
   sops.age.keyFile = lib.mkDefault "/var/lib/sops-nix/key.txt";
-  sops.age.sshKeyPaths = [ "/etc/ssh/ssh_host_ed25519_key" ];
+  sops.age.sshKeyPaths = [ ];
 
   system.activationScripts.sops-pq-key = lib.stringAfter [ "specialfs" ] ''
     if [[ ! -f ${keyFile} ]]; then
