@@ -14,6 +14,12 @@
     forwardAgent = true;
   };
 
+  hosts."github" = {
+    host = "github.com";
+    identityFile = "~/.ssh/id_ed25519";
+    identitiesOnly = true;
+  };
+
   hosts."devhack" = {
     host = "dev.hack.seattle.wa.us";
     user = "haylin";
