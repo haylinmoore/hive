@@ -24,6 +24,8 @@
     '';
   };
 
+  sops.age.keyFile = "/persistent/var/lib/sops-nix/key.txt";
+
   environment.persistence."/persistent" = {
     hideMounts = true;
     directories = [

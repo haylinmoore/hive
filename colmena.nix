@@ -16,6 +16,7 @@ in
       ./nixos/shared/ssh.nix
       ./nixos/shared/mitigations.nix
       ./nixos/shared/nix.nix
+      ./nixos/shared/sops.nix
       "${sops}/modules/sops"
     ];
 

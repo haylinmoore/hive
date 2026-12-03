@@ -15,6 +15,7 @@
     ./disk.nix
     ./wemux.nix
     ../../nixos/shared/nix.nix
+    ../../nixos/shared/sops.nix
     ../../nixos/shared/ssh.nix
     ../../nixos/shared/mitigations.nix
     ../../nixos/mesh
@@ -39,7 +40,6 @@
 
   networking.hostName = "astrid";
 
-  sops.age.sshKeyPaths = [ "/etc/ssh/ssh_host_ed25519_key" ];
   mesh.enable = true;
   services.hived.enable = true;
 
