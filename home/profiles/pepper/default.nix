@@ -18,6 +18,7 @@
   home.packages = with pkgs; [
     virtualgl
     discord
+    hive.pkgs.discord-phoenix
     spotify
     signal-desktop
     gimp
