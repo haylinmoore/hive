@@ -68,6 +68,7 @@ let
     "doof.net"
     "t4t.computer"
     "t4t.net"
+    "messwithdns.com"
   ];
 
   certs = hive.web.certs;
